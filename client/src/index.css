@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+body {
+  background-color: white;
+}
+
+@layer components {
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+  }
+  /* html {
+    scroll-behavior: smooth;
+  } */
+  .list-item-nav {
+    @apply text-sm flex flex-wrap gap-4 items-center hover:scale-105 hover:bg-gray-100 hover:cursor-pointer rounded-lg p-2;
+  }
+  .img {
+    @apply h-6 w-6;
+  }
+  .list-item-sidebar {
+    @apply p-2 flex flex-wrap gap-1 items-center hover:cursor-pointer hover:scale-105 hover:bg-slate-100 rounded-lg;
+  }
+  .centered-section-heading {
+    @apply py-5 px-2 leading-6 h-12 mb-10 text-xl mt-8 max-w-2xl mx-auto text-center;
+  }
+  .heading {
+    @apply max-sm:text-3xl max-md:text-5xl md:text-6xl tracking-tighter;
+  }
+  .button {
+    @apply py-2 px-4 rounded-xl box-border;
+  }
+  .gradient-heading {
+    @apply font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-700 via-purple-400 to-blue-400;
+  }
+  .para {
+    @apply text-gray-500;
+  }
+  .th {
+    @apply cursor-pointer text-gray-500;
+  }
+  .loading-spinner {
+    @apply w-12 h-12 border-4 border-blue-100 border-t-blue-500 rounded-full animate-spin;
+  }
+  /* .background {
+    @apply linear-gradient(120deg, #A8E6CF 0%, #FFD3B6 15%, #FF8C42 30%, #5CA0F2 50%, #FF5E5B 70%, #5CA0F2 85%, #247BA0 100%);
+  } */
+}
+
+.blop1 {
+  position: absolute;
+  left: -10%;
+  top: -15%;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(
+      63.62% 69.52% at 100% 0%,
+      rgba(247, 214, 98, 0.8) 0%,
+      rgba(247, 214, 98, 0.15)
+    ),
+    linear-gradient(
+      208.42deg,
+      #f0422a 7.46%,
+      rgba(240, 88, 42, 0.18) 42.58%,
+      rgba(240, 101, 42, 0)
+    ),
+    radial-gradient(
+      114.51% 122.83% at 0% -15.36%,
+      #e74f6a 0%,
+      rgba(231, 79, 106, 0.22) 66.72%
+    );
+  background-blend-mode: normal, normal, multiply;
+  filter: blur(50px);
+  animation: blop1 20s ease-in-out infinite alternate;
+}
+
+.blop2 {
+  position: absolute;
+  right: 0.1%;
+  bottom: 30%;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(
+      63.62% 69.52% at 100% 0%,
+      rgba(167, 162, 247, 0.8) 0%,
+      rgba(167, 162, 247, 0.15)
+    ),
+    linear-gradient(
+      208.42deg,
+      #6a5af9 7.46%,
+      rgba(106, 90, 249, 0.18) 42.58%,
+      rgba(106, 90, 249, 0)
+    ),
+    radial-gradient(
+      114.51% 122.83% at 0% -15.36%,
+      #4eadeb 0%,
+      rgba(78, 173, 235, 0.22) 66.72%
+    );
+  background-blend-mode: normal, normal, multiply;
+  filter: blur(50px);
+  animation: blop2 20s ease-in-out infinite alternate;
+}
+
+.blop3 {
+  position: absolute;
+  left: -5%; /* Changed from right */
+  bottom: -10%; /* Adjusted position */
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(
+      63.62% 69.52% at 100% 0%,
+      rgba(247, 214, 98, 0.8) 0%,
+      rgba(247, 214, 98, 0.15)
+    ),
+    linear-gradient(
+      208.42deg,
+      #f0422a 7.46%,
+      rgba(240, 88, 42, 0.18) 42.58%,
+      rgba(240, 101, 42, 0)
+    ),
+    radial-gradient(
+      114.51% 122.83% at 0% -15.36%,
+      #e74f6a 0%,
+      rgba(231, 79, 106, 0.22) 66.72%
+    );
+  background-blend-mode: normal, normal, multiply;
+  /* --- KEY CHANGE: Increased blur for a softer effect --- */
+  filter: blur(200px);
+  /* You can create a new animation or reuse an existing one */
+  /*animation: blop1 22s ease-in-out infinite alternate; /* Using blop1 animation for movement */
+}
+
+.blop4 {
+  position: absolute;
+  left: 40%; /* Changed from left */
+  top: -15%;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(
+      63.62% 69.52% at 100% 0%,
+      rgba(167, 162, 247, 0.8) 0%,
+      rgba(167, 162, 247, 0.15)
+    ),
+    linear-gradient(
+      208.42deg,
+      #6a5af9 7.46%,
+      rgba(106, 90, 249, 0.18) 42.58%,
+      rgba(106, 90, 249, 0)
+    ),
+    radial-gradient(
+      114.51% 122.83% at 0% -15.36%,
+      #4eadeb 0%,
+      rgba(78, 173, 235, 0.22) 66.72%
+    );
+  background-blend-mode: normal, normal, multiply;
+  /* --- KEY CHANGE: Increased blur for a softer effect --- */
+  filter: blur(200px);
+  /* You can create a new animation or reuse an existing one */
+  /*animation: blop2 24s ease-in-out infinite alternate; /* Using blop2 animation for movement */
+}
+
+@keyframes blop1 {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(20px, -15px);
+  }
+  100% {
+    transform: translate(-10px, 10px);
+  }
+}
+
+@keyframes blop2 {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-20px, 15px);
+  }
+  100% {
+    transform: translate(10px, -10px);
+  }
+}
